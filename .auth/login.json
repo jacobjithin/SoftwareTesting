@@ -1,0 +1,27 @@
+{
+  "cookies": [
+    {
+      "name": "cf_clearance",
+      "value": "wQmUbQq32VV.yMSVGz.NqTEBepMf93nHuupfNe.J8Pw-1763070126-1.2.1.1-LidP3o5cqMzzEVpIF9tYh2sOuVz0KMK_Mwt8Eefn5DD3pCpeLSsMq83DN7.2kVRXYpk6EAUXMkPG8JjkVxv_OJDje8Q0DnXG8fS3G6n61EQ8kWtNwdWAWh7r1GpmqYOIPZxCL85kXk9FB0TR0NWi_u1mx8C1zvIwmRd0ZPeTEcMtCfr4t6IYwDd2hWzQ6T5NfCgqhuf2VbBDbtf32QXNjZzGx7K9TRm2sV_9j8qPn94",
+      "domain": ".practicesoftwaretesting.com",
+      "path": "/",
+      "expires": 1794606125.663858,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://practicesoftwaretesting.com",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://practicesoftwaretesting.com",
+      "localStorage": [
+        {
+          "name": "auth-token",
+          "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS5wcmFjdGljZXNvZnR3YXJldGVzdGluZy5jb20vdXNlcnMvbG9naW4iLCJpYXQiOjE3NjMwNzAxMjgsImV4cCI6MTc2MzA3MDQyOCwibmJmIjoxNzYzMDcwMTI4LCJqdGkiOiJ5Zklaclo3c3p3ZkM0aDJIIiwic3ViIjoiMDFrOXpqcDcxeHFybXlmOG1qcXJreTVqYWYiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6InVzZXIifQ.JcSOpa3xtcvRW7wApdUneBUi2_kguc4CTyZu61Qv8Gc"
+        }
+      ]
+    }
+  ]
+}
