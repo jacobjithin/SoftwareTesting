@@ -3,7 +3,7 @@ import { link } from "fs";
 
 test.describe("Home Page No Auth",()=>{
 test.beforeEach(async ({page})=>{
-    await page.goto('https://practicesoftwaretesting.com/');
+    await page.goto('https://practicesoftwaretesting.com');
 
 })
 test("Check Sign In",async({page})=>{
